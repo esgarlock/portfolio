@@ -211,18 +211,6 @@ RLadies Vancouver
 * Course materials can be viewed [here](https://github.com/esgarlock/rladiesmar2020)
 
 
-
-
-
-# Skills and Interests
-**Languages:** Bilingual, English and holding B2 Level Diplôme D’études en Langue Français (DELF)  
-**Computing:** Expert with R programming language, Python and, Bash Scripts for high performance computing  
-**Leadership:** Strong work ethic and organizational skills for both individual and group settings   
-**Interests:** Loves reading fantasy novels and has been an avid knitter since 2016. 
-
-
-
-
 <!-- ### Footer
 
 
