@@ -25,33 +25,16 @@ Bédard P, Winsor GL, **Garlock ES**, Azad MB, Becker AB, Mandhane PJ, Moraes TJ
 Jia B, **Garlock ES**, Lo R, Allison MJ, Round JM, Helbing C, Verreault J, Brinkman FSL. (2022). Characterizing the Relationship Between the Skin Microbiome and Flame Retardant Exposure of the Endangered St. Lawrence Estuary Beluga. *Frontiers in Environmental Science*. DOI: https://doi.org/10.3389/fenvs.2022.954060
 
 # Conference Materials 
+**ES Garlock**, A Amar-Zifkin (2026). Data-Driven Characterization of MEDLINE Indexing Practices Using Open-Source and Publicly Available Tools. International Association for Social Science Information Service and Technology Conference  2026.  [Zenodo Files](https://zenodo.org/records/21246215)  
 
 **ES Garlock**, JC Bartlett (2024). MeSHing Around with Citation Metadata to Explore Patterns in Automatic Indexing: Preliminary Results. Canadian Health Libraries Conference, June 11-14, 2024. Winnipeg, MB, Canada. [LINK](https://osf.io/wh6qt/)  
 
 **ES Garlock**, JC Bartlett. (2024). Using Citation Metadata to Investigate the Implications of Automatic Indexing Algorithms on Information Retrieval. Concordia Library Research Forum, April 16th, 2024. Montreal QC, Canada. [LINK](https://www.youtube.com/watch?v=ORg9A5Otis8) 
 
-# Blog Posts
-
+# Blog Posts  
 ES Garlock, [Intro to Academic Literature.](https://www.academicmemories.com/literature), February 3rd, 2025.  
 ES Garlock, [Connect With CINECA-Emma Garlock](https://www.cineca-project.eu/blog-all/template-connect-with-cineca-emma-garlock), June 5th, 2020. 
 
-# Teaching Materials  
-The links found below will link to GitHub, as I have been using the platform to act as a repository of my teaching materials to ensure they can be accessed by everyone regardless of institutional credentials.  
-
-[Introduction to R for Librarians](https://esgarlock.github.io/uOttawaRSession3/#Introduction)  
-[Research Data Management Toolkit for Liaison Librarians](https://github.com/esgarlock/teaching-materials/blob/main/general-knowledgebase.mcgill.ca_display_RDM_RDM%2BToolkit%2Bfor%2BLibrarians.png)  
-[AI Literacy for STEM Undergradutes-LibGuide ](https://github.com/esgarlock/teaching-materials/blob/main/AI_literacy.md)  
-[ Bioinformatics LibGuide Creation](https://github.com/esgarlock/teaching-materials/blob/main/README.md)  
-[Legal Information LibGuide](https://github.com/esgarlock/teaching-materials/blob/0d26043a9d8e504833cc07149382fa2d5e036a3e/egarlock_maid_libguide.png)  
-[GGplot2 Lesson for RLadies Vancouver](https://github.com/esgarlock/rladiesmar2020)  
-[COVID-19 Phylogenetics Assignment](https://github.com/esgarlock/teaching-materials/blob/c7e0e89da324193424cf17e274a767dcc9606e8c/assignments/sequence_analysis.pdf) 
-
-# Chaired Conferences   
-The conference abstracts linked below are specifically for the conferences where I have been the main organizer.  
-
-[2021 Molecular Biology and Biochemistry Colloquium](https://github.com/esgarlock/teaching-materials/blob/main/MBBColloquium2021_AbstractBooklet.pdf)  
-[2021 Western Regional Shinerama Conference](https://github.com/esgarlock/teaching-materials/blob/main/WesternRC_Schedule%20.pdf)  
-# Coding Projects
-
+# Coding Projects  
 [GlobeCorr](https://globecorr.ca)  
 [Score Tracking Shiny App](https://egarlock.shinyapps.io/scoretracker_dummy/)
