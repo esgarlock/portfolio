@@ -16,7 +16,8 @@ If you are interested in seeing some examples of my work you can check out the [
 
 
 # Professional Experience
-`2025` **Research Librarian (HM-STEM)**   
+`2025-Current` 
+**Research Librarian (HM-STEM)**   
 *University of Ottawa*
 * Provide research support for graduate students and in Postgraduate Medical Education, Anatomical Sciences Education, and Pharmacy. 
 * Conduct instructional sessions for research techniques including literature searching and knowledge synthesis. 
@@ -92,7 +93,9 @@ __BSc (Honours) Biochemistry with minor in Biology__
 
 **Journal Articles-Peer Reviewed:**  
 
-**Garlock ES**, Bartlett JC. (2026). Making sense of the MeSH: The influence of automatic indexing on chemistry and genetics MEDLINE citations. *Submitted to the Journal of the Canadian Health Libraries Association.* 
+**Garlock ES**, Bartlett JC. (2026). Making sense of the MeSH: The influence of automatic indexing on chemistry and genetics MEDLINE citations. *Accepted to the Journal of the Canadian Health Libraries Association.* 
+
+Winsor GL, Cook J, Edwards J, Gill EE, Petersen C, Al-Mamaar K, Ambalavanan A, **et al.,**. (2026) Exposomics for childhood asthma. *Submitted to Nature Communications*. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.03.02.26347385v2)
 
 Y Soliman, U Yakandawala, C Leong, **ES Garlock**, FSL Brinkman, GL Winsor, AL Kozyrskyj, PJ Mandhane, SE Turvey, TJ Moraes, P Subbarao , NC Nickel, K Thiessen, MB Azad, LE Kelly. (2024) The use of prescription medications and non-prescription medications during lactation in a prospective Canadian cohort study. International Breastfeeding Journal. DOI: https://doi.org/10.1186/s13006-024-00628-x
 
@@ -104,15 +107,17 @@ Jia B, **Garlock ES**, Lo R, Allison MJ, Round JM, Helbing C, Verreault J, Brink
 
 Tindale, L., Stockdale, J.E., Coombe, M., **Garlock, ES.**, Lau, W.Y.V., Saraswat, M., Zhang, L., Chen, D., Wallinga, J., Colijn, C. (2020). Evidence for transmission of COVID-19 prior to symptom onset. *eLife*. DOI: 10.7554/eLife.57149
 
-**Oral Presentations** 
+**Oral Presentations**   
 
-**ES Garlock**, A Amar-Zifkin (2026). Data-Driven Characterization of MEDLINE Indexing Practices Using Open-Source and Publicly Available Tools. International Association for Social Science Information Service and Technology Conference  2026.  
+Sikora L, da Silva E, **Garlock E**, Visintini S, Labelle P, Rokolj T. (2026). Building an Interdisciplinary Knowledge Synthesis Service: A Collaborative Workflow for Sustainable Library Support. LESS Conference. June 15th. Virtual.  
 
-A Amar-Zifkin, R Le Faive, **ES Garlock** , T Ekmekjian, V Paquet, TLandry (2026). Assessing the performance of the National Library of Medicine’s Medical Text Indexer - neXt-generation (MTIX) MEDLINE indexing algorithm. Canadian Health Libraries Conference. June 2nd-5th, 2026. Quebec City, QC, Canada.  
+**ES Garlock**, A Amar-Zifkin (2026). Data-Driven Characterization of MEDLINE Indexing Practices Using Open-Source and Publicly Available Tools. International Association for Social Science Information Service and Technology Conference  2026.  [Zenodo Files](https://zenodo.org/records/21246215)
+
+A Amar-Zifkin, R Le Faive, **ES Garlock** , T Ekmekjian, V Paquet, T Landry (2026). Assessing the performance of the National Library of Medicine’s Medical Text Indexer - neXt-generation (MTIX) MEDLINE indexing algorithm. Canadian Health Libraries Conference. June 2nd-5th, 2026. Quebec City, QC, Canada.  
 
 **ES Garlock**, A Amar-Zifkin. (2026). Characterizing curation : creating a readily-accessible changelog of MEDLINE indexing. Canadian Health Libraries Conference. June 2nd-5th, 2026. Quebec City, QC, Canada. [Presentation]. June 2nd-5th. Virtual.  
 
-**ES Garlock (2026)**. Considerations for the use of Artificial Intelligence for Medical Education. International Congress of Academic Medicine. April 16th, 2026. Ottawa, ON, Canada.
+**ES Garlock** (2026). Considerations for the use of Artificial Intelligence for Medical Education. International Congress of Academic Medicine. April 16th, 2026. Ottawa, ON, Canada.
 
  **ES Garlock**, JC Bartlett (2025). Investigating the Impact of the NLM Automatic Indexer on Information Retrieval using citation metadata. Canadian Health Libraries Conference, June 3-6, 2025. Vancouver, BC, Canada. 
 
@@ -161,7 +166,9 @@ ES Garlock, [Connect With CINECA-Emma Garlock](https://www.cineca-project.eu/blo
 &ensp;`2015-2019` 	Dean’s List Academic Standing Mount Allison University  
 &ensp;`2016-2017` 	Murray Sears Award in Chemistry  
 
-# Service and Volunteering
+# Service and Volunteering  
+`2026` **uOttawa Omni Advisory Committee**. Committee Member.  
+
 `2025-2026` **Journal of the Canadian Health Libraries Association**. Peer Reviewer.  
 
 `2025-2026` **uOttawa Library Training Committee**. Committee Member.
@@ -192,6 +199,7 @@ ES Garlock, [Connect With CINECA-Emma Garlock](https://www.cineca-project.eu/blo
 
 
 ## Additional Teaching Experience and Invited Lectures 
+`2026` **Instructor**. Title: Setting Yourself Up for Success: Key Steps for Preparing your Systematic Reviews. [Intobiotech Summer Research Symposium.](https://intbiotech.ca/)  
 `2026` **Guest Lecturer**.  Title: Automatic Indexing at the NLM.  McGill School of Information Studies-INFS 671: Health Sciences Information.  
 `2026` **Guest Lecturer**.  Title: Application of AI to Subject Heading Indexing. UOttawa School of Information Studies-ISI 6314 The Publishing Business.   
 `2026` **Guest Lecturer**.  Title: Application of AI to Subject Heading Indexing. UOttawa School of Information Studies-ISI 6300 AI and Information Policy.   
