@@ -14,7 +14,9 @@ Supervisor: Dr. Fiona Brinkman
 Supervisor: Dr. K. Fraser Clark 
 
 
-# Journal Articles-Peer Reviewed
+# Journal Articles-Peer Reviewed  
+
+**Garlock ES**, Bartlett JC. (2026). Making sense of the MeSH: The influence of automatic indexing on chemistry and genetics MEDLINE citations. *Journal of the Canadian Health Libraries Association*. DOI: https://doi.org/10.29173/jchla29925  
 
 Soliman Y, Uma Yakandawala U, Leong C, **Garlock ES**, Brinkman FSL , Winsor GL, Kozyrskyj AL, Mandhane PJ, Turvey SE, Moraes TJ, Subbarao P, Nickel NC, Thiessen K, Azad MB, Kelly LE. (2024) The use of prescription medications and non-prescription medications during lactation in a prospective Canadian cohort study. *International Breastfeeding Journal*. DOI: https://doi.org/10.1186/s13006-024-00628-x 
 
