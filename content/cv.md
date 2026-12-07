@@ -93,11 +93,11 @@ __BSc (Honours) Biochemistry with minor in Biology__
 
 **Journal Articles-Peer Reviewed:**  
 
-**Garlock ES**, Bartlett JC. (2026). Making sense of the MeSH: The influence of automatic indexing on chemistry and genetics MEDLINE citations. *Accepted to the Journal of the Canadian Health Libraries Association.* 
+**Garlock ES**, Bartlett JC. (2026). Making sense of the MeSH: The influence of automatic indexing on chemistry and genetics MEDLINE citations. *Journal of the Canadian Health Libraries Association*. DOI: https://doi.org/10.29173/jchla29925  
 
 Winsor GL, Cook J, Edwards J, Gill EE, Petersen C, Al-Mamaar K, Ambalavanan A, **et al.,**. (2026) Exposomics for childhood asthma. *Submitted to Nature Communications*. [medRxiv](https://www.medrxiv.org/content/10.64898/2026.03.02.26347385v2)
 
-Y Soliman, U Yakandawala, C Leong, **ES Garlock**, FSL Brinkman, GL Winsor, AL Kozyrskyj, PJ Mandhane, SE Turvey, TJ Moraes, P Subbarao , NC Nickel, K Thiessen, MB Azad, LE Kelly. (2024) The use of prescription medications and non-prescription medications during lactation in a prospective Canadian cohort study. International Breastfeeding Journal. DOI: https://doi.org/10.1186/s13006-024-00628-x
+Y Soliman, U Yakandawala, C Leong, **ES Garlock**, FSL Brinkman, GL Winsor, AL Kozyrskyj, PJ Mandhane, SE Turvey, TJ Moraes, P Subbarao , NC Nickel, K Thiessen, MB Azad, LE Kelly. (2024) The use of prescription medications and non-prescription medications during lactation in a prospective Canadian cohort study. *International Breastfeeding Journal.* DOI: https://doi.org/10.1186/s13006-024-00628-x
 
 Arab M, Woods N, **Garlock ES**, Winsor GL, Parks JP, Jia B, Doiron D, Takaro T, Brook JR, Brinkman FSL. (2023). GlobeCorr: Interactive globe-based visualization for correlation Datasets. *Bioinformatic Advances.* DOI: https://doi.org/10.1093/bioadv/vbac099 
 
@@ -134,7 +134,7 @@ M Monosky, **ES Garlock**, C Turp, K Howard, C Pecoskie, AB Rod. (2023). Buildin
 **Abstracts-Published**  
 All abstracts published as posters unless otherwise indicated 
 
-M Peeva, **ES Garlock**, S Dufour.  Peripheral Precocious Puberty Secondary to Ovarian Cysts in Prepubertal Girls-A Scoping Review and Case report. World Congress Pediatric Gynecology, April 23rd-25th, 2026. San Francisco, CA, USA.  
+M Peeva, **ES Garlock**, S Dufour.  Peripheral Precocious Puberty Secondary to Ovarian Cysts in Prepubertal Girls-A Scoping Review and Case report. World Congress Pediatric Gynecology, April 23rd-25th, 2026. San Francisco, CA, USA. [LINK](https://www.jpagonline.org/article/S1083-3188(26)00117-8/abstract)  
 
 **ES Garlock**, JC Bartlett (2024). MeSHing Around with Citation Metadata to Explore Patterns in Automatic Indexing: Preliminary Results. Canadian Health Libraries Conference, June 11-14, 2024. Winnipeg, MB, Canada. [LINK](https://osf.io/wh6qt/)  
 
